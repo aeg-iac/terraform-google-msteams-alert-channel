@@ -55,7 +55,7 @@ flowchart LR
 
 ```tf
 module "msteams_alert_channel_sys" {
-  source = "git::https://github.com/aeg-iac/terraform-google-msteams-alert-channel.git?ref=v4.0.0"
+  source = "git::https://github.com/aeg-iac/terraform-google-msteams-alert-channel.git?ref=v1.0.0"
 
   project_id = "my-project"
   project_number = "123456789012"
